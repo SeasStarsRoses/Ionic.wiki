@@ -13,7 +13,7 @@ Non-copyright restrictions: https://commons.wikimedia.org/wiki/Commons:Non-copyr
 Welcome to the Ionic wiki!<br><br>
 Homepage: https://ionicframework.com/
 # 2. Presentation
-Ionic Presentation: https://seasstarsroses.github.io/Ionic/
+Ionic Presentation: https://seasstarsroses.github.io/Ionic/index.html
 ***
 # 3. Launch
 Launch your first app: https://ionicframework.com/getting-started<br>
