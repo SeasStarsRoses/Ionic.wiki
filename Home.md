@@ -4,6 +4,7 @@
 - [1. Welcome](#1-welcome)
 - [2. Presentation](#2-presentation)
 - [3. Launch](#3-launch)
+- [4. Stencil](#3-launch)
 ***
 # 1. Welcome
 <a href="url"><img src="https://upload.wikimedia.org/wikipedia/commons/d/d1/Ionic_Logo.svg" height="173" width="512"></a><br>
@@ -18,3 +19,8 @@ Ionic Presentation: https://seasstarsroses.github.io/Ionic/index.html
 # 3. Launch
 Launch your first app: https://ionicframework.com/getting-started<br>
 Troubleshooting when running into problems using proxy: https://ionicframework.com/docs/cli/configuring.html#using-a-proxy
+***
+# 4. Stencil
+* [Stencil Web Page](https://stenciljs.com/)
+* [Stencil Basis for Webpages and Apps based on Web Components](https://github.com/ionic-team/stencil-app-starter)
+
