@@ -17,8 +17,23 @@ Homepage: https://ionicframework.com/
 Ionic Presentation: https://seasstarsroses.github.io/Ionic/index.html
 ***
 # 3. Launch
-Launch your first app: https://ionicframework.com/getting-started<br>
-Troubleshooting when running into problems using proxy: https://ionicframework.com/docs/cli/configuring.html#using-a-proxy
+- Launch your first app: https://ionicframework.com/getting-started<br>
+- Troubleshooting
+  - When running into problems on your company Laptop use proxy: https://ionicframework.com/docs/cli/configuring.html#using-a-proxy
+  - When this is not working clone the [ionic-unit-testing-example](https://github.com/ionic-team/ionic-unit-testing-example) repository directly from git.
+- Setup: `npm install`
+- Launch
+  - Default: `ionic serve`
+  - Android and i/OS: `ionic serv -l`
+- Components
+  - [Components](https://ionicframework/docs)
+  - Choose `UI Compontnets`
+  - Choose `Action Sheets`
+  - Choose a component, for example `Radio Alert`
+- Test: Choose `npm run test`
+- Exercises: 
+  - Change a variable in TypeScript
+  - Add a Ionic component 
 ***
 # 4. Stencil
 * [Stencil Web Page](https://stenciljs.com/)
