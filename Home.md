@@ -3,8 +3,15 @@
 <!-- See Table of Contents generator at http://tableofcontents.herokuapp.com/ -->
 - [1. Welcome](#1-welcome)
 - [2. Presentation](#2-presentation)
-- [3. Launch](#3-launch)
-- [4. Stencil](#3-launch)
+- [3. Stencil](#3-stencil)
+- [4. Exercises](#4-exercises)
+  - [4.1 Hello](#41-hello)
+  - [4.2 Model View View Controller](#42-model-view-view-controller)
+  - [4.3 Add Component](#43-add-component)
+  - [4.4 Testing](#44-testing)
+    - [4.4.1 GUI Test](#441-gui-test)
+    - [4.4.2 Variable Test](#442-variable-test)
+    - [4.4.3 Method Test](#443-method-test)
 ***
 # 1. Welcome
 <a href="url"><img src="https://upload.wikimedia.org/wikipedia/commons/d/d1/Ionic_Logo.svg" height="173" width="512"></a><br>
@@ -16,7 +23,12 @@ Homepage: https://ionicframework.com/
 # 2. Presentation
 Ionic Presentation: https://seasstarsroses.github.io/Ionic/index.html
 ***
-# 3. Launch
+# 3. Stencil
+* [Stencil Web Page](https://stenciljs.com/)
+* [Stencil Basis for Webpages and Apps based on Web Components](https://github.com/ionic-team/stencil-app-starter)
+***
+# 4. Exercises
+## 4.1 Hello
 - Launch your first app: https://ionicframework.com/getting-started<br>
 - Troubleshooting
   - When running into problems on your company Laptop use proxy: https://ionicframework.com/docs/cli/configuring.html#using-a-proxy
@@ -25,17 +37,43 @@ Ionic Presentation: https://seasstarsroses.github.io/Ionic/index.html
 - Launch
   - Default: `ionic serve`
   - Android and i/OS: `ionic serv -l`
-- Components
-  - [Components](https://ionicframework/docs)
-  - Choose `UI Compontnets`
-  - Choose `Action Sheets`
-  - Choose a component, for example `Radio Alert`
-- Test: Choose `npm run test`
-- Exercises: 
-  - Change a variable in TypeScript
-  - Add a Ionic component 
-***
-# 4. Stencil
-* [Stencil Web Page](https://stenciljs.com/)
-* [Stencil Basis for Webpages and Apps based on Web Components](https://github.com/ionic-team/stencil-app-starter)
+## 4.2 Model View View Controller
+Add a variable:
+- In `page1.html` add `{{hello}}`
+- In the `page1.ts` class `Page1` add  `public hello: string = "Hello"`
+## 4.3 Add Component
+- [Components](https://ionicframework.com/docs)
+- Choose `UI Compontnets`
+- Choose `Action Sheets`
+- Choose a component, for example `Radio Alert`
+- Choose `Demo Source` and integrate the code example into your app.
+## 4.4 Testing
+### 4.4.1 GUI Test
+In `page1.spec.ts` add<br>
+`it('should have expected <h3> text', () => {`<br>
+    `fixture.detectChanges();`<br>
+    `const h3 = de.nativeElement;`<br>
+    `expect(h3.innerText).toMatch(/hello/i,`<br>
+      `'<h3> should say something about "Hello"');`<br>
+  `});`<br>
+Choose `npm run test`
+### 4.4.2 Variable Test
+In `page1.spec.ts` add<br>
+`it('should have correct hello text', () => {`<br>
+`expect(comp.hello).toMatch(/hello/i,`<br>
+`'hello text should say something about "Hello"');`<br>
+`});`<br>
+Choose `npm run test`
+### 4.4.3 Method Test
+In `page1.ts` add a function like<br>
+` public f( param: number ) : boolean {`<br>
+    `return true;`<br>
+  `}`<br>
+In `page1.spec.ts` check if method always returns true<br>
+`it('should return true', () => {`<br>
+    `expect(comp.f(4)).toEqual(true,`<br>
+      `'should always return true');`<br>
+  `});`<br>
+Choose `npm run test`
+
 
